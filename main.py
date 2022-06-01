@@ -1,3 +1,4 @@
+import utils.session
 from flask import Flask,session,render_template,jsonify,flash,request,make_response
 import flask_wtf
 from flask_sqlalchemy import SQLAlchemy
